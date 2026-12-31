@@ -2,8 +2,7 @@ import { xchacha20poly1305 } from "@noble/ciphers/chacha.js";
 import { equalBytes, managedNonce, randomBytes } from "@noble/ciphers/utils.js";
 import { base64 } from "@scure/base";
 import { z } from "zod";
-import { schema, type Database } from "../domain/model.ts";
-import { sample } from "../domain/sample.ts";
+import { emptyDatabase, schema, type Database } from "../domain/model.ts";
 
 const storageKey = "mixora-balance.v1";
 const encrypted = z.strictObject({
@@ -88,7 +87,7 @@ export class BookStorage {
     const raw = this.#storage.getItem(storageKey);
     this.#raw = raw;
     if (raw === null) {
-      const initial = sample();
+      const initial = emptyDatabase();
       this.#persist(initial, null);
       return initial;
     }

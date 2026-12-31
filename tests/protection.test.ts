@@ -2,6 +2,26 @@ import assert from "node:assert/strict";
 import test from "node:test";
 import { BookStorage, PasswordError } from "../src/storage/book.ts";
 import { sample } from "../src/domain/sample.ts";
+import { historyOf } from "../src/domain/history.ts";
+import { ledger, totals } from "../src/domain/model.ts";
+
+test("İlk açılışta tek profil, sıfır bakiye ve boş geçmiş kaydedilir", () => {
+  const records = new Map<string, string>();
+  const storage = {
+    getItem: (key: string) => records.get(key) ?? null,
+    setItem: (key: string, value: string) => records.set(key, value),
+  };
+  const db = new BookStorage(storage).read();
+  assert.ok(db !== "locked", "Yeni defter kilitli olamaz");
+  assert.equal(db.profiles.length, 1);
+  const [profile] = db.profiles;
+  assert.equal(profile.id, db.active);
+  assert.deepEqual(profile.transactions, []);
+  assert.deepEqual(profile.obligations, []);
+  assert.deepEqual(historyOf(profile), []);
+  assert.equal(totals(ledger(profile), profile.obligations).balance, 0);
+  assert.deepEqual(new BookStorage(storage).read(), db);
+});
 
 function fixture() {
   const db = sample();
