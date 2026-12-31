@@ -2,13 +2,13 @@
 
 **Gelir, gider, alacak ve borçlarını Windows’ta çevrimdışı takip et.** Bugün elinde ne kadar para olduğunu, kimden ödeme beklediğini ve hangi borcun vadesinin yaklaştığını tek ekranda gör. Hesap açman gerekmez. Kayıtların kendi bilgisayarında kalır.
 
-[**Windows x64 için indir**](https://github.com/mixorastudiodev/mixora-balance/releases/download/v1.1.1/mixora-balance-1.1.1-windows-x64-setup.exe) · [Tüm sürümler](https://github.com/mixorastudiodev/mixora-balance/releases) · [English guide](README.md)
+[**Windows x64 için indir**](https://github.com/mixorastudiodev/mixora-balance/releases/download/v1.0/mixora-balance-1.0-windows-x64-setup.exe) · [Tüm sürümler](https://github.com/mixorastudiodev/mixora-balance/releases) · [English guide](README.md)
 
 ![Örnek verilerle genel bakış ekranında bakiye, yaklaşan ödemeler, son altı ay ve son işlemler](docs/genel-bakis.png)
 
 ## İlk kaydını oluştur
 
-1. [Kurulum dosyasını](https://github.com/mixorastudiodev/mixora-balance/releases/download/v1.1.1/mixora-balance-1.1.1-windows-x64-setup.exe) çalıştır veya [kurulumsuz EXE’yi](https://github.com/mixorastudiodev/mixora-balance/releases/latest/download/mixora-balance.exe) indir. İki seçenek de [Microsoft Edge WebView2](https://developer.microsoft.com/microsoft-edge/webview2/) kullanır. Bilgisayarında WebView2 yoksa kurulum sırasında internet gerekir. Dosyalar dijital olarak imzalanmadığı için Windows yayıncı uyarısı gösterebilir.
+1. [Kurulum dosyasını](https://github.com/mixorastudiodev/mixora-balance/releases/download/v1.0/mixora-balance-1.0-windows-x64-setup.exe) çalıştır veya [kurulumsuz EXE’yi](https://github.com/mixorastudiodev/mixora-balance/releases/latest/download/mixora-balance.exe) indir. İki seçenek de [Microsoft Edge WebView2](https://developer.microsoft.com/microsoft-edge/webview2/) kullanır. Bilgisayarında WebView2 yoksa kurulum sırasında internet gerekir. Dosyalar dijital olarak imzalanmadığı için Windows yayıncı uyarısı gösterebilir.
 2. İlk açılışta **Kişisel** profili 0,00 ₺ bakiye ve boş geçmişle gelir. Ekran görüntülerindeki kayıtlar yalnızca örnektir. Ev ve iş harcamalarını ayrı tutmak için **Kişisel → Yeni Profil** seçebilirsin.
 3. **Hızlı İşlemler** bölümünde **Gelir** veya **Gider** seç. Tutarı yaz, kategoriyi seç ve kaydet. Örneğin `1250,90` yazdığında tutar `1.250,90` olarak görünür.
 4. **Ayarlar → Görünüm → Dil / Language** bölümünden Türkçe veya İngilizce seçebilirsin. Bu tercih kilit ekranında da geçerlidir. Tarih seçicinin biçimini Windows belirler. Para birimini değiştirdiğinde tüm profillerde simge değişir, kur dönüşümü yapılmaz.

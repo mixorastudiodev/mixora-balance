@@ -2,13 +2,13 @@
 
 **A personal finance tracker for Windows that works offline.** See what you have today, what you owe and what you expect to receive. Keep your records on your own computer, without signing up for an account.
 
-[**Download for Windows x64**](https://github.com/mixorastudiodev/mixora-balance/releases/download/v1.1.1/mixora-balance-1.1.1-windows-x64-setup.exe) · [All releases](https://github.com/mixorastudiodev/mixora-balance/releases) · [Türkçe rehber](README.tr.md)
+[**Download for Windows x64**](https://github.com/mixorastudiodev/mixora-balance/releases/download/v1.0/mixora-balance-1.0-windows-x64-setup.exe) · [All releases](https://github.com/mixorastudiodev/mixora-balance/releases) · [Türkçe rehber](README.tr.md)
 
 ![The English dashboard shows balances, upcoming payments, six months of cash flow and recent transactions using sample data](docs/overview.png)
 
 ## Start with your own numbers
 
-1. Run the [Windows installer](https://github.com/mixorastudiodev/mixora-balance/releases/download/v1.1.1/mixora-balance-1.1.1-windows-x64-setup.exe) or download the [standalone EXE](https://github.com/mixorastudiodev/mixora-balance/releases/latest/download/mixora-balance.exe). Both use [Microsoft Edge WebView2](https://developer.microsoft.com/microsoft-edge/webview2/). If the runtime is missing, the installer needs internet access to download it. The binaries are unsigned, so Windows may show a publisher warning.
+1. Run the [Windows installer](https://github.com/mixorastudiodev/mixora-balance/releases/download/v1.0/mixora-balance-1.0-windows-x64-setup.exe) or download the [standalone EXE](https://github.com/mixorastudiodev/mixora-balance/releases/latest/download/mixora-balance.exe). Both use [Microsoft Edge WebView2](https://developer.microsoft.com/microsoft-edge/webview2/). If the runtime is missing, the installer needs internet access to download it. The binaries are unsigned, so Windows may show a publisher warning.
 2. The app starts in Turkish. Open **Ayarlar → Görünüm → Dil / Language** and choose **English**. Your choice also applies to the lock screen. Windows controls the native date picker.
 3. Your **Personal** profile starts with a zero balance and an empty history. The screenshots show example entries only. Choose **Personal → New Profile** to keep household and freelance expenses separate.
 4. In **Quick Entry**, choose **Income** or **Expense**, enter an amount, select a category and save. Thousands separators appear as you type. Changing the currency setting changes the symbol across profiles without converting the amounts.

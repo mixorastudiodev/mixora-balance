@@ -1809,7 +1809,7 @@ dependencies = [
 
 [[package]]
 name = "mixora-balance"
-version = "1.1.1"
+version = "1.0.0"
 dependencies = [
  "rfd",
  "tauri",
